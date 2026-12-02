@@ -5,7 +5,7 @@ Drone pilot tools and resources from **AtoZ CyberLabs** in San Diego. This is th
 ## Tools
 
 - **FOB Calculator**: [**Open the calculator**](https://atozcyberlabs.github.io/AtoZ-Drone-Aviation/fob-calculator/) · [View the code](fob-calculator/)  
-  A fuel-on-board tracker for aircraft with tip tanks, built for a tablet in the cockpit. This is a review copy of Alan Spero's FOB Calculator v8.1 with suggested usability changes (see [CHANGES.md](fob-calculator/CHANGES.md)). All credit for the original goes to Alan: [alanspero.github.io/fob-calculator](https://alanspero.github.io/fob-calculator/)
+  A fuel-on-board tracker for aircraft with tip tanks, built for a tablet in the cockpit. This is a review copy of Alan Spero's FOB Calculator v8.1 with suggested usability changes (see [CHANGES.md](fob-calculator/CHANGES.md)). All credit for the original goes to Alan: [alanspero.github.io/fob-calculator](https://alanspero.github.io/fob-calculator/) 
 
 ## Training we recommend: Pilot Institute 
 
