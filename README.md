@@ -8,6 +8,8 @@ Drone pilot tools and resources from **AtoZ CyberLabs** in San Diego. This is th
 
 ## Training we recommend: Pilot Institute
 
+<img src="assets/pilot-institute-logo.png" alt="Pilot Institute logo" width="64">
+
 [Pilot Institute](https://pilotinstitute.com/) offers online courses for drone and airplane pilots, including Part 107 test prep. Their weekly **Drone News Update** covers what's changing in the US drone world, and we play it as-is on our in-store displays.
 
 - Courses: [pilotinstitute.com](https://pilotinstitute.com/)
