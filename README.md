@@ -1,6 +1,6 @@
 # AtoZ Drone & Aviation
 
-Drone pilot tools and resources from **AtoZ CyberLabs** in San Diego. This is the online side of our drone section: tools we build or review, plus trusted training we recommend for people studying for the FAA Part 107 exam and flying commercially. Each tool lives in its own folder.
+Drone pilot tools and resources from **AtoZ CyberLabs** in San Diego. This is the online side of our drone section: tools we build or review, plus trusted training we recommend for people studying for the FAA Part 107 exam and flying commercially. Each tool lives in its own folder. 
 
 ## Tools
 
